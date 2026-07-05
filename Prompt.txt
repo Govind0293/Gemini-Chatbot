@@ -1,0 +1,11 @@
+Task: Create a simple Chatbot using gemini API key using python
+Features:
+1. Answer every questions
+2. Good and easy to use interface
+3. Support keyboard keys like enter (to send message) and shift+enter (to go to new line)
+4. Stores chat history in json format and the history on interface like in chatgpt.
+5. Response should not just a plain text.
+Suggest rest of features that should be there.
+
+Give step by step instructions of structure of project and files/folder and requirements.
+Give complete code for each file
